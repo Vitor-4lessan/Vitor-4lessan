@@ -1,6 +1,6 @@
 # Olá, eu sou o Vitor Alessandro 👋
 
-**Desenvolvedor Full Stack (Web e Mobile) com IA**
+**Desenvolvedor Full Stack (Web)**
 
 Crio aplicações integradas com TypeScript, React e Cloudflare, usando IA no desenvolvimento, com testes e documentação.
 
