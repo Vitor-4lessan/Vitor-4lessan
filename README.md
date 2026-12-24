@@ -31,3 +31,5 @@ Plataforma de recrutamento e gestão de um clã de Blood Strike.
 ## 📫 Contato
 
 [![E-mail](https://img.shields.io/badge/E--mail-tx9vitor%40gmail.com-D14836?style=flat-square&logo=gmail&logoColor=white)](mailto:tx9vitor@gmail.com)
+
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=flat-square)](https://www.linkedin.com/in/Vitor-4lessan)
